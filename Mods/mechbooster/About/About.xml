@@ -11,11 +11,27 @@
       <steamWorkshopUrl>steam://url/CommunityFilePage/2574315206</steamWorkshopUrl></li>
   </modDependencies>
   <loadAfter><li>Ludeon.RimWorld.Biotech</li><li>imranfish.xmlextensions</li></loadAfter>
-  <description>REQUIRES XML Extensions and the Biotech DLC.
+  <description>
+REQUIRES XML Extensions and the Biotech DLC.
 
-Adjust the speed of vanilla mechs, friendly and hostile. Lifter, Constructoid, Cleansweeper, Agrihand, Fabricor and Paramedic are 4x by default; the rest, including Militor, start at normal speed. Set each speed under Options > Mod Settings > mechbooster, then restart the game.
+This Mod gives you speed controls over all vanilla mechs.
+
+Warning for balance there is not separation from hostile and friendly,
+Watching two Militors race to fight at 30 c/s is hilarious. MAX setting is 59c/s because anything over that amount lagged my game. 30 c/s is the perfect balance so far.
+
+Adjust the speed of vanilla mechs, friendly and hostile. Lifter, Constructoid, Cleansweeper, Agrihand, Fabricor and Paramedic are 4x by default; 
+
+The rest, including Militor, start at normal speed. Set each speed under Options > Mod Settings > mechbooster, then restart the game.
 
 Based on Endy's Lifter x4 patch, but heavily modified. MAX speed is super cheat, but super fun late game.
 
-Based on https://steamcommunity.com/sharedfiles/filedetails/?id=2884189004</description>
+This mod is xml. Report issues, If I don't find them first. Thanks!
+
+Based on https://steamcommunity.com/sharedfiles/filedetails/?id=2884189004
+
+
+
+SourceCode @ https://github.com/tek-aevl/RimWorld/tree/603767aef5ba44eb94eafcc2f96bd96daa84140a/Mods/mechbooster
+
+I have a mod that makes my mechs auto engage, and this became my favorite mod thanks to that.
 </ModMetaData>
