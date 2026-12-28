@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>LightBelt_Steel</defName>
+    <label>steel light belt</label>
+    <description>A belt with a small lamp, made with steel.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>1500</WorkToMake>
+      <Mass>1</Mass>
+    </statBases>
+    <costList><Steel>33</Steel></costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+    </recipeMaker>
+    <apparel><developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(255,240,220,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>LightBelt_Silver</defName>
+    <label>silver light belt</label>
+    <description>A belt with a small lamp, made with silver.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>1500</WorkToMake>
+      <Mass>1</Mass>
+    </statBases>
+    <costList><Silver>33</Silver></costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+    </recipeMaker>
+    <apparel><developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(180,210,255,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>LightBelt_Gold</defName>
+    <label>gold light belt</label>
+    <description>A belt with a small lamp, made with gold.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>1500</WorkToMake>
+      <Mass>1</Mass>
+    </statBases>
+    <costList><Gold>33</Gold></costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+    </recipeMaker>
+    <apparel><developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(255,180,60,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>LightBelt_Uranium</defName>
+    <label>uranium light belt</label>
+    <description>A belt with a small lamp, made with uranium.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>1500</WorkToMake>
+      <Mass>1</Mass>
+    </statBases>
+    <costList><Uranium>33</Uranium></costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+    </recipeMaker>
+    <apparel><developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(90,255,110,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>
