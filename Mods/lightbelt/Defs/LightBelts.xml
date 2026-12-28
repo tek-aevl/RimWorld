@@ -14,7 +14,12 @@
     </apparel>
     <thingSetMakerTags Inherit="False" />
     <generateCommonality>0</generateCommonality>
-    <comps>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li><compClass>CompColorable</compClass></li>
+      <li><compClass>CompQuality</compClass></li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Shield"><blocksRangedWeapons>false</blocksRangedWeapons></li>
       <li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(255,240,220,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled></li>
     </comps>
   </ThingDef>
@@ -32,7 +37,12 @@
     </apparel>
     <thingSetMakerTags Inherit="False" />
     <generateCommonality>0</generateCommonality>
-    <comps>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li><compClass>CompColorable</compClass></li>
+      <li><compClass>CompQuality</compClass></li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Shield"><blocksRangedWeapons>false</blocksRangedWeapons></li>
       <li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(180,210,255,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled></li>
     </comps>
   </ThingDef>
@@ -50,7 +60,12 @@
     </apparel>
     <thingSetMakerTags Inherit="False" />
     <generateCommonality>0</generateCommonality>
-    <comps>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li><compClass>CompColorable</compClass></li>
+      <li><compClass>CompQuality</compClass></li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Shield"><blocksRangedWeapons>false</blocksRangedWeapons></li>
       <li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(255,180,60,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled></li>
     </comps>
   </ThingDef>
@@ -68,7 +83,12 @@
     </apparel>
     <thingSetMakerTags Inherit="False" />
     <generateCommonality>0</generateCommonality>
-    <comps>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li><compClass>CompColorable</compClass></li>
+      <li><compClass>CompQuality</compClass></li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Shield"><blocksRangedWeapons>false</blocksRangedWeapons></li>
       <li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(90,255,110,0)</glowColor><colorPickerEnabled>true</colorPickerEnabled></li>
     </comps>
   </ThingDef>
