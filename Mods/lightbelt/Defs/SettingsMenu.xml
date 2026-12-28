@@ -5,6 +5,10 @@
   <modId>tek.lightbelt</modId>
   <label>lightbelt</label>
   <settings>
+    <li Class="XmlExtensions.Setting.Slider"><key>speedSteel</key><label>Steel belt speed bonus: {speedSteel} (default 4.6 = 100% boost)</label><defaultValue>4.6</defaultValue><min>0</min><max>10</max><decimals>1</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>speedSilver</key><label>Silver belt speed bonus: {speedSilver} (default 4.6 = 100% boost)</label><defaultValue>4.6</defaultValue><min>0</min><max>10</max><decimals>1</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>speedGold</key><label>Gold belt speed bonus: {speedGold} (default 4.6 = 100% boost)</label><defaultValue>4.6</defaultValue><min>0</min><max>10</max><decimals>1</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>speedUranium</key><label>Uranium belt speed bonus: {speedUranium} (default 4.6 = 100% boost)</label><defaultValue>4.6</defaultValue><min>0</min><max>10</max><decimals>1</decimals></li>
     <li Class="XmlExtensions.Setting.Text"><text>Glow radius</text><font>Medium</font><anchor>Middle</anchor></li>
     <li Class="XmlExtensions.Setting.Slider"><key>radiusSteel</key><label>Steel belt glow radius: {radiusSteel} (default 6)</label><defaultValue>6</defaultValue><min>1</min><max>30</max><decimals>0</decimals></li>
     <li Class="XmlExtensions.Setting.Slider"><key>radiusSilver</key><label>Silver belt glow radius: {radiusSilver} (default 6)</label><defaultValue>6</defaultValue><min>1</min><max>30</max><decimals>0</decimals></li>
