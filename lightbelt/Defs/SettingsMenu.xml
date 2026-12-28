@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<XmlExtensions.SettingsMenuDef>
+  <defName>lightbelt_menu</defName>
+  <modId>tek.lightbelt</modId>
+  <label>lightbelt</label>
+  <settings>
+    <li Class="XmlExtensions.Setting.Text"><text>Glow radius</text><font>Medium</font><anchor>Middle</anchor></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>radiusSteel</key><label>Steel belt glow radius: {radiusSteel} (default 6)</label><defaultValue>6</defaultValue><min>1</min><max>30</max><decimals>0</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>radiusSilver</key><label>Silver belt glow radius: {radiusSilver} (default 6)</label><defaultValue>6</defaultValue><min>1</min><max>30</max><decimals>0</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>radiusGold</key><label>Gold belt glow radius: {radiusGold} (default 6)</label><defaultValue>6</defaultValue><min>1</min><max>30</max><decimals>0</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>radiusUranium</key><label>Uranium belt glow radius: {radiusUranium} (default 6)</label><defaultValue>6</defaultValue><min>1</min><max>30</max><decimals>0</decimals></li>
+    <li Class="XmlExtensions.Setting.GapLine"/>
+    <li Class="XmlExtensions.Setting.Checkbox"><key>advanced</key><label>Advanced: show material costs (restart to apply)</label><defaultValue>false</defaultValue></li>
+    <li Class="XmlExtensions.Setting.ResetSettings"/>
+  </settings>
+</XmlExtensions.SettingsMenuDef>
+</Defs>
