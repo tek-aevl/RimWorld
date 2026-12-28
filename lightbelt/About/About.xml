@@ -4,7 +4,9 @@
   <author>tek</author>
   <packageId>tek.lightbelt</packageId>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
-  <description>Craftable light belts. Color depends on the material.</description>
+  <description>Craftable light belts. Color depends on the material.
+  SourceCode @ https://github.com/tek-aevl/RimWorld/tree/main/lightbelt
+  </description>
   <modDependencies><li><packageId>imranfish.xmlextensions</packageId><displayName>XML Extensions</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2574315206</steamWorkshopUrl></li></modDependencies>
   <loadAfter><li>imranfish.xmlextensions</li></loadAfter>
 </ModMetaData>
