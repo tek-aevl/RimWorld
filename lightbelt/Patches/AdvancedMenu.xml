@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+<Operation Class="XmlExtensions.OptionalPatch">
+  <modId>tek.lightbelt</modId>
+  <key>advanced</key>
+  <defaultValue>false</defaultValue>
+  <caseTrue>
+    <Operation Class="PatchOperationInsert">
+      <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="lightbelt_menu"]/settings/li[@Class="XmlExtensions.Setting.ResetSettings"]</xpath>
+      <order>Prepend</order>
+      <value>
+    <li Class="XmlExtensions.Setting.Slider"><key>costSteel</key><label>Advanced: Steel belt cost: {costSteel} (default 33)</label><defaultValue>33</defaultValue><min>1</min><max>150</max><decimals>0</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>costSilver</key><label>Advanced: Silver belt cost: {costSilver} (default 33)</label><defaultValue>33</defaultValue><min>1</min><max>150</max><decimals>0</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>costGold</key><label>Advanced: Gold belt cost: {costGold} (default 33)</label><defaultValue>33</defaultValue><min>1</min><max>150</max><decimals>0</decimals></li>
+    <li Class="XmlExtensions.Setting.Slider"><key>costUranium</key><label>Advanced: Uranium belt cost: {costUranium} (default 33)</label><defaultValue>33</defaultValue><min>1</min><max>150</max><decimals>0</decimals></li>
+      </value>
+    </Operation>
+  </caseTrue>
+</Operation>
+</Patch>
