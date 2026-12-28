@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>radiusSteel</key><defaultValue>6</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Steel"]/comps/li[@Class="CompProperties_Glower"]/glowRadius</xpath><value><glowRadius>{radiusSteel}</glowRadius></value></Operation>
+</apply></Operation>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>radiusSilver</key><defaultValue>6</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Silver"]/comps/li[@Class="CompProperties_Glower"]/glowRadius</xpath><value><glowRadius>{radiusSilver}</glowRadius></value></Operation>
+</apply></Operation>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>radiusGold</key><defaultValue>6</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Gold"]/comps/li[@Class="CompProperties_Glower"]/glowRadius</xpath><value><glowRadius>{radiusGold}</glowRadius></value></Operation>
+</apply></Operation>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>radiusUranium</key><defaultValue>6</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Uranium"]/comps/li[@Class="CompProperties_Glower"]/glowRadius</xpath><value><glowRadius>{radiusUranium}</glowRadius></value></Operation>
+</apply></Operation>
+<Operation Class="XmlExtensions.OptionalPatch">
+  <modId>tek.lightbelt</modId>
+  <key>advanced</key>
+  <defaultValue>false</defaultValue>
+  <caseTrue>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>costSteel</key><defaultValue>33</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Steel"]/costList/Steel</xpath><value><Steel>{costSteel}</Steel></value></Operation>
+</apply></Operation>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>costSilver</key><defaultValue>33</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Silver"]/costList/Silver</xpath><value><Silver>{costSilver}</Silver></value></Operation>
+</apply></Operation>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>costGold</key><defaultValue>33</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Gold"]/costList/Gold</xpath><value><Gold>{costGold}</Gold></value></Operation>
+</apply></Operation>
+<Operation Class="XmlExtensions.UseSetting"><modId>tek.lightbelt</modId><key>costUranium</key><defaultValue>33</defaultValue><apply>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="LightBelt_Uranium"]/costList/Uranium</xpath><value><Uranium>{costUranium}</Uranium></value></Operation>
+</apply></Operation>
+  </caseTrue>
+</Operation>
+</Patch>
