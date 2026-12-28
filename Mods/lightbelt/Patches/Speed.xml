@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="XmlExtensions.UseSetting">
+    <modId>tek.lightbelt</modId>
+    <key>speedSteel</key>
+    <defaultValue>4.6</defaultValue>
+    <apply>
+      <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="LightBelt_Steel"]/equippedStatOffsets/MoveSpeed</xpath>
+        <value><MoveSpeed>{speedSteel}</MoveSpeed></value>
+      </Operation>
+    </apply>
+  </Operation>
+  <Operation Class="XmlExtensions.UseSetting">
+    <modId>tek.lightbelt</modId>
+    <key>speedSilver</key>
+    <defaultValue>4.6</defaultValue>
+    <apply>
+      <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="LightBelt_Silver"]/equippedStatOffsets/MoveSpeed</xpath>
+        <value><MoveSpeed>{speedSilver}</MoveSpeed></value>
+      </Operation>
+    </apply>
+  </Operation>
+  <Operation Class="XmlExtensions.UseSetting">
+    <modId>tek.lightbelt</modId>
+    <key>speedGold</key>
+    <defaultValue>4.6</defaultValue>
+    <apply>
+      <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="LightBelt_Gold"]/equippedStatOffsets/MoveSpeed</xpath>
+        <value><MoveSpeed>{speedGold}</MoveSpeed></value>
+      </Operation>
+    </apply>
+  </Operation>
+  <Operation Class="XmlExtensions.UseSetting">
+    <modId>tek.lightbelt</modId>
+    <key>speedUranium</key>
+    <defaultValue>4.6</defaultValue>
+    <apply>
+      <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="LightBelt_Uranium"]/equippedStatOffsets/MoveSpeed</xpath>
+        <value><MoveSpeed>{speedUranium}</MoveSpeed></value>
+      </Operation>
+    </apply>
+  </Operation>
+</Patch>
