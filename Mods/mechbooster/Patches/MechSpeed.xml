@@ -132,4 +132,4 @@
           <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedApocriton}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases</xpath><value><MoveSpeed>{speedApocriton}</MoveSpeed></value></nomatch></li>
           </operations></Operation>
       </apply></Operation>
-</Patch>====
+</Patch>
