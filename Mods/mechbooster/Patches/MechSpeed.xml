@@ -1,135 +1,135 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedLifter</key><defaultValue>11.2</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lifter"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedLifter}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases</xpath><value><MoveSpeed>{speedLifter}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lifter"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedLifter}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lifter"]/statBases</xpath><value><MoveSpeed>{speedLifter}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedConstructoid</key><defaultValue>13.6</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedConstructoid}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases</xpath><value><MoveSpeed>{speedConstructoid}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedConstructoid}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Constructoid"]/statBases</xpath><value><MoveSpeed>{speedConstructoid}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCleansweeper</key><defaultValue>13.6</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCleansweeper}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases</xpath><value><MoveSpeed>{speedCleansweeper}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCleansweeper}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Cleansweeper"]/statBases</xpath><value><MoveSpeed>{speedCleansweeper}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedAgrihand</key><defaultValue>13.6</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedAgrihand}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases</xpath><value><MoveSpeed>{speedAgrihand}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedAgrihand}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Agrihand"]/statBases</xpath><value><MoveSpeed>{speedAgrihand}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedFabricor</key><defaultValue>13.6</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedFabricor}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases</xpath><value><MoveSpeed>{speedFabricor}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedFabricor}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Fabricor"]/statBases</xpath><value><MoveSpeed>{speedFabricor}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedParamedic</key><defaultValue>15.2</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedParamedic}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases</xpath><value><MoveSpeed>{speedParamedic}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedParamedic}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Paramedic"]/statBases</xpath><value><MoveSpeed>{speedParamedic}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedTunneler</key><defaultValue>1.9</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedTunneler}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases</xpath><value><MoveSpeed>{speedTunneler}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedTunneler}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tunneler"]/statBases</xpath><value><MoveSpeed>{speedTunneler}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedMilitor</key><defaultValue>3.8</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Militor"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedMilitor}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases</xpath><value><MoveSpeed>{speedMilitor}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Militor"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedMilitor}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Militor"]/statBases</xpath><value><MoveSpeed>{speedMilitor}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedWarUrchin</key><defaultValue>4.2</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedWarUrchin}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases</xpath><value><MoveSpeed>{speedWarUrchin}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedLegionary</key><defaultValue>4.3</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Legionary"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedLegionary}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases</xpath><value><MoveSpeed>{speedLegionary}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedTesseron</key><defaultValue>4.7</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedTesseron}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases</xpath><value><MoveSpeed>{speedTesseron}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedScorcher</key><defaultValue>4.5</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedScorcher}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases</xpath><value><MoveSpeed>{speedScorcher}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedScyther</key><defaultValue>4.7</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scyther"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedScyther}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases</xpath><value><MoveSpeed>{speedScyther}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedLancer</key><defaultValue>4.7</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lancer"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedLancer}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases</xpath><value><MoveSpeed>{speedLancer}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedPikeman</key><defaultValue>2.5</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedPikeman}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases</xpath><value><MoveSpeed>{speedPikeman}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCentipedeBlaster</key><defaultValue>1.9</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCentipedeBlaster}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases</xpath><value><MoveSpeed>{speedCentipedeBlaster}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCentipedeGunner</key><defaultValue>1.9</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCentipedeGunner}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases</xpath><value><MoveSpeed>{speedCentipedeGunner}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCentipedeBurner</key><defaultValue>1.9</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCentipedeBurner}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases</xpath><value><MoveSpeed>{speedCentipedeBurner}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedDiabolus</key><defaultValue>2.4</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedDiabolus}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases</xpath><value><MoveSpeed>{speedDiabolus}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedWarUrchin}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_WarUrchin"]/statBases</xpath><value><MoveSpeed>{speedWarUrchin}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedWarqueen</key><defaultValue>1.6</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedWarqueen}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases</xpath><value><MoveSpeed>{speedWarqueen}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCenturion</key><defaultValue>1.6</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Centurion"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCenturion}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases</xpath><value><MoveSpeed>{speedCenturion}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedWarqueen}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Warqueen"]/statBases</xpath><value><MoveSpeed>{speedWarqueen}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedLegionary</key><defaultValue>4.3</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Legionary"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedLegionary}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Legionary"]/statBases</xpath><value><MoveSpeed>{speedLegionary}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedTesseron</key><defaultValue>4.7</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedTesseron}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Tesseron"]/statBases</xpath><value><MoveSpeed>{speedTesseron}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedScorcher</key><defaultValue>4.5</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedScorcher}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scorcher"]/statBases</xpath><value><MoveSpeed>{speedScorcher}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedScyther</key><defaultValue>4.7</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scyther"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedScyther}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Scyther"]/statBases</xpath><value><MoveSpeed>{speedScyther}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedLancer</key><defaultValue>4.7</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lancer"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedLancer}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Lancer"]/statBases</xpath><value><MoveSpeed>{speedLancer}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedPikeman</key><defaultValue>2.5</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedPikeman}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Pikeman"]/statBases</xpath><value><MoveSpeed>{speedPikeman}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCentipedeBlaster</key><defaultValue>1.9</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCentipedeBlaster}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBlaster"]/statBases</xpath><value><MoveSpeed>{speedCentipedeBlaster}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCentipedeGunner</key><defaultValue>1.9</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCentipedeGunner}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeGunner"]/statBases</xpath><value><MoveSpeed>{speedCentipedeGunner}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCentipedeBurner</key><defaultValue>1.9</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCentipedeBurner}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_CentipedeBurner"]/statBases</xpath><value><MoveSpeed>{speedCentipedeBurner}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+  <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedDiabolus</key><defaultValue>2.4</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedDiabolus}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Diabolus"]/statBases</xpath><value><MoveSpeed>{speedDiabolus}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+ <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedCenturion</key><defaultValue>1.6</defaultValue><apply>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Centurion"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedCenturion}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Centurion"]/statBases</xpath><value><MoveSpeed>{speedCenturion}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
   <Operation Class="XmlExtensions.UseSetting"><modId>tek.mechbooster</modId><key>speedApocriton</key><defaultValue>3.2</defaultValue><apply>
-    <Operation Class="PatchOperationSequence"><operations>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]</xpath><value><statBases /></value></nomatch></li>
-      <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedApocriton}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases</xpath><value><MoveSpeed>{speedApocriton}</MoveSpeed></value></nomatch></li>
-    </operations></Operation>
-  </apply></Operation>
-</Patch>
+      <Operation Class="PatchOperationSequence"><operations>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases</xpath><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]</xpath><value><statBases /></value></nomatch></li>
+          <li Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases/MoveSpeed</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases/MoveSpeed</xpath><value><MoveSpeed>{speedApocriton}</MoveSpeed></value></match><nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Mech_Apocriton"]/statBases</xpath><value><MoveSpeed>{speedApocriton}</MoveSpeed></value></nomatch></li>
+          </operations></Operation>
+      </apply></Operation>
+</Patch>====
